@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#FFEDE3"/>
+  <!-- Grooming Table (identical alignment) -->
+  <rect x="90" y="380" width="620" height="120" rx="18" fill="#F0E0C9"/>
+  <rect x="90" y="372" width="620" height="22" rx="11" fill="#F2B830"/>
+  <!-- Pomeranian AFTER: Round Teddy Trim -->
+  <g transform="translate(235 90)">
+    <!-- Smooth Round Cloud Body -->
+    <circle cx="165" cy="202" r="86" fill="#FE932D"/>
+    <!-- Ears -->
+    <ellipse cx="104" cy="64" rx="20" ry="24" transform="rotate(-18 104 64)" fill="#E07616"/>
+    <ellipse cx="226" cy="64" rx="20" ry="24" transform="rotate(18 226 64)" fill="#E07616"/>
+    <!-- Smooth Round Head -->
+    <circle cx="165" cy="124" r="70" fill="#FFA64D"/>
+    <ellipse cx="165" cy="146" rx="34" ry="24" fill="#FFEFD6"/>
+    <!-- Bright Eyes & Smile -->
+    <circle cx="136" cy="118" r="9.5" fill="#1A1C1A"/>
+    <circle cx="133" cy="115" r="3.5" fill="#FFFFFF"/>
+    <circle cx="194" cy="118" r="9.5" fill="#1A1C1A"/>
+    <circle cx="191" cy="115" r="3.5" fill="#FFFFFF"/>
+    <ellipse cx="165" cy="138" rx="10" ry="7" fill="#1A1C1A"/>
+    <path d="M153 152 Q165 162 177 152" stroke="#4F4534" stroke-width="4" stroke-linecap="round"/>
+    <!-- Teal Collar & Gold Medallion -->
+    <rect x="116" y="182" width="98" height="13" rx="6.5" fill="#006687"/>
+    <circle cx="165" cy="202" r="11" fill="#F2B830" stroke="#FFFFFF" stroke-width="3"/>
+    <!-- Neat Paws -->
+    <ellipse cx="124" cy="272" rx="23" ry="14" fill="#FFEFD6"/>
+    <ellipse cx="206" cy="272" rx="23" ry="14" fill="#FFEFD6"/>
+  </g>
+</svg>

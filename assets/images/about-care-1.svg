@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F4F4F0"/>
+  <circle cx="400" cy="300" r="220" fill="#FFEFD6"/>
+  <!-- Diagnostic Tablet / Frame -->
+  <rect x="175" y="135" width="450" height="330" rx="28" fill="#FFFFFF" stroke="#D3C5AE" stroke-width="4"/>
+  <rect x="210" y="170" width="380" height="190" rx="18" fill="#003548"/>
+  <!-- Clean ECG / Care Pulse -->
+  <path d="M235 270 L305 270 L330 218 L358 320 L386 242 L412 270 L565 270" stroke="#C1E8FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Veterinary Cross Badge -->
+  <circle cx="535" cy="215" r="24" fill="#F2B830"/>
+  <rect x="531" y="201" width="8" height="28" rx="3" fill="#261900"/>
+  <rect x="521" y="211" width="28" height="8" rx="3" fill="#261900"/>
+  <!-- Stethoscope Curve -->
+  <path d="M265 392 C265 442 335 442 335 392" stroke="#7A5900" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="265" cy="392" r="10" fill="#FE932D"/>
+  <circle cx="335" cy="392" r="10" fill="#FE932D"/>
+  <path d="M300 430 C300 470 430 470 465 420" stroke="#7A5900" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="472" cy="410" r="22" fill="#F2B830" stroke="#7A5900" stroke-width="5"/>
+  <circle cx="472" cy="410" r="8" fill="#FFFFFF"/>
+  <!-- Calm Detail Lines -->
+  <rect x="215" y="388" width="24" height="24" rx="8" fill="#FFEDE3"/>
+  <rect x="525" y="395" width="65" height="12" rx="6" fill="#EEEEEB"/>
+  <rect x="525" y="418" width="45" height="10" rx="5" fill="#F0E0C9"/>
+</svg>

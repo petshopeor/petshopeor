@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#EEEEEB"/>
+  <!-- Grooming Table -->
+  <rect x="90" y="380" width="620" height="120" rx="18" fill="#E2E3DF"/>
+  <rect x="90" y="372" width="620" height="22" rx="11" fill="#D3C5AE"/>
+  <!-- Persian Cat BEFORE: Shaggy/Unbrushed Coat -->
+  <g transform="translate(230 95)">
+    <!-- Shaggy Tail -->
+    <path d="M275 245 C330 245 352 195 330 155 C312 125 280 148 292 175" stroke="#CBB79C" stroke-width="34" stroke-linecap="round"/>
+    <!-- Messy Fluffy Silhouette -->
+    <path d="M75 268 C45 240 50 185 78 158 C72 132 82 108 102 95 L96 42 L134 68 C154 62 186 62 206 68 L244 42 L238 95 C258 108 268 132 262 158 C290 185 295 240 265 268 Z" fill="#E4D7C5"/>
+    <!-- Unruly Tuft Strands -->
+    <path d="M70 180 L48 192 M66 212 L42 222 M270 180 L292 192 M274 212 L298 222 M122 54 L114 34 M218 54 L226 34" stroke="#B5A187" stroke-width="7" stroke-linecap="round"/>
+    <!-- Tangled Fur Patches -->
+    <ellipse cx="120" cy="215" rx="22" ry="14" fill="#CBB79C"/>
+    <ellipse cx="222" cy="208" rx="24" ry="15" fill="#CBB79C"/>
+    <!-- Shaggy Face -->
+    <ellipse cx="170" cy="132" rx="78" ry="66" fill="#EDE3D5"/>
+    <!-- Fur Over Eyes -->
+    <path d="M108 108 Q135 124 156 108 M184 108 Q205 124 232 108" stroke="#9D886E" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="136" cy="126" r="8" fill="#4F4534"/>
+    <circle cx="204" cy="126" r="8" fill="#4F4534"/>
+    <path d="M164 142 L176 142 L170 150 Z" fill="#914D00"/>
+    <!-- Unruly Whiskers -->
+    <path d="M115 148 L72 136 M114 158 L70 166 M225 148 L268 136 M226 158 L270 166" stroke="#817662" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Paws -->
+    <ellipse cx="122" cy="272" rx="28" ry="16" fill="#DFD1BE"/>
+    <ellipse cx="218" cy="272" rx="28" ry="16" fill="#DFD1BE"/>
+  </g>
+</svg>

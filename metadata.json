@@ -1,0 +1,6 @@
+{
+  "name": "کلینیک حیوانات خانگی پاستور تبریز",
+  "description": "وب‌سایت پیشنهادی کلینیک حیوانات خانگی پاستور در تبریز شامل صفحه اصلی، خدمات، درباره ما و تماس با ما.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

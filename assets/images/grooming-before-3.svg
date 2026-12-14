@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#EEEEEB"/>
+  <!-- Grooming Table -->
+  <rect x="90" y="380" width="620" height="120" rx="18" fill="#E2E3DF"/>
+  <rect x="90" y="372" width="620" height="22" rx="11" fill="#D3C5AE"/>
+  <!-- Pomeranian BEFORE: Overgrown Shaggy Coat -->
+  <g transform="translate(235 90)">
+    <!-- Messy Fluffy Ruff -->
+    <path d="M62 260 C35 220 38 158 76 128 C66 90 95 45 140 52 L165 36 L190 52 C235 45 264 90 254 128 C292 158 295 220 268 260 Z" fill="#D98B38"/>
+    <!-- Shaggy Strands -->
+    <path d="M52 175 L30 185 M48 210 L26 220 M278 175 L300 185 M282 210 L304 220 M165 36 L165 18" stroke="#A6611E" stroke-width="8" stroke-linecap="round"/>
+    <!-- Ears -->
+    <path d="M98 76 L108 32 L138 64 Z" fill="#B86E24"/>
+    <path d="M232 76 L222 32 L192 64 Z" fill="#B86E24"/>
+    <!-- Face -->
+    <ellipse cx="165" cy="134" rx="70" ry="58" fill="#E7A154"/>
+    <ellipse cx="165" cy="152" rx="34" ry="24" fill="#F6DFC2"/>
+    <circle cx="136" cy="126" r="8" fill="#1A1C1A"/>
+    <circle cx="194" cy="126" r="8" fill="#1A1C1A"/>
+    <ellipse cx="165" cy="144" rx="10" ry="7" fill="#1A1C1A"/>
+    <!-- Untrimmed Paws -->
+    <ellipse cx="118" cy="272" rx="28" ry="16" fill="#C97C2F"/>
+    <ellipse cx="212" cy="272" rx="28" ry="16" fill="#C97C2F"/>
+  </g>
+</svg>

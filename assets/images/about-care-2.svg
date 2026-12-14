@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#FFEFD6"/>
+  <circle cx="400" cy="300" r="235" fill="#FFFFFF"/>
+  <circle cx="400" cy="300" r="195" fill="#FFEDE3"/>
+  <!-- Gentle Care Hands Cradle -->
+  <path d="M210 388 C250 435 325 462 400 462 C475 462 550 435 590 388" stroke="#FE932D" stroke-width="26" stroke-linecap="round"/>
+  <!-- Happy Golden Dog Face -->
+  <g transform="translate(275 170)">
+    <ellipse cx="48" cy="95" rx="28" ry="52" transform="rotate(14 48 95)" fill="#914D00"/>
+    <ellipse cx="202" cy="95" rx="28" ry="52" transform="rotate(-14 202 95)" fill="#914D00"/>
+    <circle cx="125" cy="112" r="78" fill="#F2B830"/>
+    <ellipse cx="125" cy="136" rx="44" ry="30" fill="#FFEFD6"/>
+    <!-- Happy Relaxed Eyes -->
+    <path d="M84 98 Q96 86 108 98" stroke="#1A1C1A" stroke-width="6" stroke-linecap="round"/>
+    <path d="M142 98 Q154 86 166 98" stroke="#1A1C1A" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="125" cy="126" rx="13" ry="9" fill="#1A1C1A"/>
+    <path d="M110 144 Q125 160 140 144" stroke="#4F4534" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- Floating Warm Heart -->
+  <path d="M400 122 C389 106 364 108 364 129 C364 147 400 166 400 166 C400 166 436 147 436 129 C436 108 411 106 400 122 Z" fill="#FE932D"/>
+</svg>

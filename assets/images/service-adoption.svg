@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#FFEDE3"/>
+  <circle cx="400" cy="300" r="245" fill="#FFEFD6"/>
+  <!-- Cozy Home Arch -->
+  <path d="M170 290 L400 110 L630 290 L630 490 C630 508 616 520 598 520 L202 520 C184 520 170 508 170 490 Z" fill="#FFFFFF" stroke="#D3C5AE" stroke-width="4"/>
+  <path d="M142 302 L400 96 L658 302" stroke="#FE932D" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Warm Heart Accent -->
+  <path d="M400 205 C386 184 352 186 352 214 C352 238 400 264 400 264 C400 264 448 238 448 214 C448 186 414 184 400 205 Z" fill="#FE932D"/>
+  <!-- Friendly Puppy -->
+  <g transform="translate(225 290)">
+    <!-- Body -->
+    <ellipse cx="95" cy="145" rx="64" ry="52" fill="#F2B830"/>
+    <!-- Tail -->
+    <path d="M35 142 Q8 115 20 88" stroke="#F2B830" stroke-width="18" stroke-linecap="round"/>
+    <!-- Ears -->
+    <ellipse cx="52" cy="70" rx="22" ry="38" transform="rotate(14 52 70)" fill="#914D00"/>
+    <ellipse cx="144" cy="70" rx="22" ry="38" transform="rotate(-14 144 70)" fill="#914D00"/>
+    <!-- Head -->
+    <circle cx="98" cy="76" r="52" fill="#F8BD35"/>
+    <ellipse cx="98" cy="92" rx="28" ry="20" fill="#FFEFD6"/>
+    <!-- Eyes & Nose -->
+    <circle cx="78" cy="68" r="6.5" fill="#1A1C1A"/>
+    <circle cx="118" cy="68" r="6.5" fill="#1A1C1A"/>
+    <ellipse cx="98" cy="84" rx="9" ry="6.5" fill="#1A1C1A"/>
+    <path d="M88 96 Q98 106 108 96" stroke="#4F4534" stroke-width="4" stroke-linecap="round"/>
+    <!-- Collar -->
+    <rect x="64" y="122" width="68" height="12" rx="6" fill="#006687"/>
+    <!-- Paws -->
+    <ellipse cx="70" cy="195" rx="18" ry="11" fill="#F8BD35"/>
+    <ellipse cx="122" cy="195" rx="18" ry="11" fill="#F8BD35"/>
+  </g>
+  <!-- Calm Cat -->
+  <g transform="translate(430 318)">
+    <!-- Tail -->
+    <path d="M120 155 Q162 142 152 94" stroke="#914D00" stroke-width="16" stroke-linecap="round"/>
+    <!-- Body -->
+    <ellipse cx="76" cy="128" rx="48" ry="44" fill="#FE932D"/>
+    <!-- Ears -->
+    <path d="M38 56 L46 14 L74 42 Z" fill="#FE932D"/>
+    <path d="M114 56 L106 14 L78 42 Z" fill="#FE932D"/>
+    <path d="M46 50 L50 26 L68 42 Z" fill="#FFEDE3"/>
+    <path d="M106 50 L102 26 L84 42 Z" fill="#FFEDE3"/>
+    <!-- Head -->
+    <circle cx="76" cy="66" r="42" fill="#FE932D"/>
+    <ellipse cx="76" cy="78" rx="22" ry="15" fill="#FFEFD6"/>
+    <circle cx="60" cy="60" r="5.5" fill="#1A1C1A"/>
+    <circle cx="92" cy="60" r="5.5" fill="#1A1C1A"/>
+    <path d="M72 72 L80 72 L76 78 Z" fill="#914D00"/>
+    <!-- Whiskers -->
+    <path d="M44 74 L22 70 M44 82 L22 84" stroke="#4F4534" stroke-width="3" stroke-linecap="round"/>
+    <path d="M108 74 L130 70 M108 82 L130 84" stroke="#4F4534" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

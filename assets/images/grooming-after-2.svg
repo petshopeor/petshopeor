@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#FFEFD6"/>
+  <!-- Grooming Table (identical alignment) -->
+  <rect x="90" y="380" width="620" height="120" rx="18" fill="#F0E0C9"/>
+  <rect x="90" y="372" width="620" height="22" rx="11" fill="#F2B830"/>
+  <!-- Persian Cat AFTER: Clean, Brushed, Teddy Trim -->
+  <g transform="translate(230 95)">
+    <!-- Smooth Plumed Tail -->
+    <path d="M270 245 C325 245 346 196 326 156" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round"/>
+    <!-- Neat Rounded Body -->
+    <path d="M84 268 C62 240 66 186 92 160 C86 134 94 110 112 96 L104 48 L138 72 C156 66 184 66 202 72 L236 48 L228 96 C246 110 254 134 248 160 C274 186 278 240 256 268 Z" fill="#FFFFFF" stroke="#F0E0C9" stroke-width="3"/>
+    <!-- Clean Face -->
+    <ellipse cx="170" cy="132" rx="72" ry="62" fill="#FFFFFF"/>
+    <path d="M114 68 L136 82 L116 90 Z" fill="#FFEDE3"/>
+    <path d="M226 68 L204 82 L224 90 Z" fill="#FFEDE3"/>
+    <!-- Bright Expressive Eyes -->
+    <circle cx="136" cy="126" r="10.5" fill="#1A1C1A"/>
+    <circle cx="133" cy="122" r="3.5" fill="#FFFFFF"/>
+    <circle cx="204" cy="126" r="10.5" fill="#1A1C1A"/>
+    <circle cx="201" cy="122" r="3.5" fill="#FFFFFF"/>
+    <path d="M164 142 L176 142 L170 150 Z" fill="#FE932D"/>
+    <path d="M158 156 Q170 164 182 156" stroke="#4F4534" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Neat Whiskers -->
+    <path d="M118 148 L80 144 M118 158 L80 162 M222 148 L260 144 M222 158 L260 162" stroke="#D3C5AE" stroke-width="3" stroke-linecap="round"/>
+    <!-- Warm Golden Kerchief -->
+    <path d="M118 186 L222 186 L170 232 Z" fill="#FE932D"/>
+    <rect x="114" y="180" width="112" height="12" rx="6" fill="#F2B830"/>
+    <!-- Clean Paws -->
+    <ellipse cx="126" cy="272" rx="25" ry="15" fill="#FFFFFF" stroke="#F0E0C9" stroke-width="2"/>
+    <ellipse cx="214" cy="272" rx="25" ry="15" fill="#FFFFFF" stroke="#F0E0C9" stroke-width="2"/>
+  </g>
+</svg>
